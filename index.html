@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Odonto Excellence Guaratinguetá — Odontologia Completa e Estética</title>
+  <meta name="description" content="Odonto Excellence Guaratinguetá: clínico geral, ortodontia, implantes, próteses, endodontia, clareamento e estética facial no Centro de Guaratinguetá/SP. Agende sua avaliação." />
+  <meta name="theme-color" content="#C8101E" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scrollProgress"></span></div>
+
+  <!-- Header -->
+  <header class="header" id="siteHeader">
+    <div class="header__inner">
+      <a href="#topo" class="brand" aria-label="Odonto Excellence Guaratinguetá — Início">
+        <img src="assets/logo-oe-official.webp" alt="Odonto Excellence" class="brand__logo" width="150" height="43" />
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__unit">GUARATINGUETÁ · SP</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#especialidades" class="nav__link">Especialidades</a>
+        <a href="#clinica" class="nav__link">A Clínica</a>
+        <a href="#agendar" class="nav__link">Avaliação</a>
+        <a href="#depoimentos" class="nav__link">Depoimentos</a>
+        <a href="#localizacao" class="nav__link">Onde Estamos</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="status-pill" id="liveStatusPill" aria-live="polite">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span id="liveStatusText">SEG–SEX · 08H–19H</span>
+        </div>
+        <a href="#agendar" class="btn btn--primary btn--sm">
+          <span>Agendar Avaliação</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <button class="burger" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <div class="drawer__top">
+        <span class="mono-tag">GUARATINGUETÁ // SP</span>
+        <button class="drawer__close" id="menuClose" type="button" aria-label="Fechar menu">✕</button>
+      </div>
+      <nav class="drawer__nav" aria-label="Menu móvel">
+        <a href="#especialidades" class="drawer__link"><span>01</span> Especialidades</a>
+        <a href="#clinica" class="drawer__link"><span>02</span> A Clínica</a>
+        <a href="#agendar" class="drawer__link"><span>03</span> Agendar Avaliação</a>
+        <a href="#depoimentos" class="drawer__link"><span>04</span> Depoimentos</a>
+        <a href="#localizacao" class="drawer__link"><span>05</span> Onde Estamos</a>
+      </nav>
+      <div class="drawer__cta">
+        <a href="https://api.whatsapp.com/send?phone=5512982561703&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Excellence%20Guaratinguet%C3%A1." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">WhatsApp (12) 98256-1703</a>
+        <a href="tel:+551230137750" class="btn btn--outline btn--full">Ligar (12) 3013-7750</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="topo">
+    <!-- Editorial Split Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__badges hero-enter">
+            <span class="chip chip--red">
+              <span class="chip__dot"></span>
+              FRANQUIA INTERNACIONAL · 5 PAÍSES
+            </span>
+            <span class="chip">4,8 ★ GOOGLE (26 AVALIAÇÕES)</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="line-wrap"><span class="line-reveal">Conquiste seu</span></span>
+            <span class="line-wrap"><span class="line-reveal delay-1"><em>melhor sorriso</em></span></span>
+            <span class="line-wrap"><span class="line-reveal delay-2">em <span class="text-red">Guaratinguetá.</span></span></span>
+          </h1>
+
+          <p class="hero__lead hero-enter delay-2">
+            Odontologia humanizada, cuidado integral e tecnologia de ponta no Centro da cidade. Do preventivo à estética avançada, acompanhamos toda a sua jornada com transparência e conforto.
+          </p>
+
+          <div class="hero__actions hero-enter delay-3">
+            <a href="#agendar" class="btn btn--primary btn--lg">
+              <span>Agendar Avaliação Gratuita</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=5512982561703&text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o%20na%20Odonto%20Excellence%20Guaratinguet%C3%A1." target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--lg">
+              <span>WhatsApp (12) 98256-1703</span>
+            </a>
+          </div>
+
+          <div class="hero__rt hero-enter delay-3">
+            <span class="mono-tag">RESPONSÁVEL TÉCNICA</span>
+            <p>Dra. Jéssica de Araújo Pavan · CROSP-CL 021.668 · CRO-SP 13.1874</p>
+          </div>
+        </div>
+
+        <div class="hero__visual hero-enter delay-1">
+          <div class="hero-frame">
+            <img src="assets/hero-smile.webp" alt="Paciente sorrindo com conforto na clínica Odonto Excellence Guaratinguetá" class="hero-frame__img" id="heroImg" />
+            <div class="hero-frame__tag">
+              <span class="hero-frame__script">Seu sorriso na Maior!</span>
+              <span class="hero-frame__sub">R. Comendador Rodrigues Alves, 382 · Centro</span>
+            </div>
+          </div>
+
+          <div class="hero-float">
+            <div class="hero-float__score">4,8<span>/5</span></div>
+            <div>
+              <strong>Excelência aprovada</strong>
+              <span>26 avaliações reais no Google</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Franchise Authority Strip -->
+    <section class="franchise-bar" aria-label="Autoridade da rede Odonto Excellence">
+      <div class="container franchise-bar__grid">
+        <div class="f-stat">
+          <strong>+1.343</strong>
+          <span>Unidades em 5 países</span>
+        </div>
+        <div class="f-stat">
+          <strong>+4,5M</strong>
+          <span>Pacientes atendidos</span>
+        </div>
+        <div class="f-stat">
+          <strong>17 Anos</strong>
+          <span>De história e método</span>
+        </div>
+        <div class="f-stat">
+          <strong>7 Áreas</strong>
+          <span>Em um só endereço</span>
+        </div>
+        <div class="f-stat f-stat--cta">
+          <a href="https://odontoexcellence.com.br/" target="_blank" rel="noopener noreferrer" class="franchise-link">
+            <span>Odonto Excellence no Mundo</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Interactive Specialties Explorer -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-tag">01 // TRATAMENTOS COMPLETOS</span>
+          <div class="section-head__grid">
+            <h2 class="section-title">Cuidado integral,<br /><em>do preventivo à estética.</em></h2>
+            <p class="section-desc">
+              Selecione uma especialidade para conhecer como atuamos em cada etapa do seu sorriso — com atendimento humanizado, diagnóstico claro e agendamento direto.
+            </p>
+          </div>
+        </div>
+
+        <div class="spec-explorer reveal">
+          <div class="spec-list" role="tablist" aria-label="Especialidades da clínica">
+            <button type="button" class="spec-item is-active" role="tab" aria-selected="true" data-spec="clinico">
+              <span class="spec-item__num">01</span>
+              <span class="spec-item__name">Clínico Geral</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+            <button type="button" class="spec-item" role="tab" aria-selected="false" data-spec="ortodontia">
+              <span class="spec-item__num">02</span>
+              <span class="spec-item__name">Ortodontia</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+            <button type="button" class="spec-item" role="tab" aria-selected="false" data-spec="implantes">
+              <span class="spec-item__num">03</span>
+              <span class="spec-item__name">Implantes Dentários</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+            <button type="button" class="spec-item" role="tab" aria-selected="false" data-spec="proteses">
+              <span class="spec-item__num">04</span>
+              <span class="spec-item__name">Próteses Dentárias</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+            <button type="button" class="spec-item" role="tab" aria-selected="false" data-spec="endodontia">
+              <span class="spec-item__num">05</span>
+              <span class="spec-item__name">Endodontia (Canal)</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+            <button type="button" class="spec-item" role="tab" aria-selected="false" data-spec="clareamento">
+              <span class="spec-item__num">06</span>
+              <span class="spec-item__name">Clareamento Dental</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+            <button type="button" class="spec-item" role="tab" aria-selected="false" data-spec="estetica">
+              <span class="spec-item__num">07</span>
+              <span class="spec-item__name">Estética, Lentes &amp; Botox</span>
+              <span class="spec-item__arrow">→</span>
+            </button>
+          </div>
+
+          <article class="spec-detail" id="specDetailCard" aria-live="polite">
+            <div class="spec-detail__media">
+              <img src="assets/clinica-suite.webp" alt="Consultório preparado para diagnóstico clínico completo" id="specImg" loading="lazy" />
+              <span class="spec-detail__pill" id="specTag">PREVENÇÃO &amp; SAÚDE BUCAL</span>
+            </div>
+            <div class="spec-detail__body">
+              <span class="mono-tag" id="specCode">ESPECIALIDADE 01 // CLÍNICO GERAL</span>
+              <h3 id="specTitle">Clínico Geral &amp; Prevenção</h3>
+              <p id="specDesc">
+                A base de um sorriso duradouro. Realizamos avaliação completa, profilaxia (limpeza profunda), restaurações estéticas e acompanhamento contínuo para prevenir problemas antes que causem dor.
+              </p>
+              <ul class="bullet-list" id="specBullets">
+                <li>Avaliação diagnóstica completa com plano personalizado</li>
+                <li>Limpeza periódica, controle de tártaro e restaurações</li>
+                <li>Encaminhamento integrado com todas as áreas na própria clínica</li>
+              </ul>
+              <div class="spec-detail__actions">
+                <a href="#agendar" class="btn btn--primary" id="specSelectBtn" data-pick="Clínico Geral">Agendar para esta especialidade</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Clinic & Philosophy -->
+    <section class="section section--warm" id="clinica">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-tag">02 // ESTRUTURA EM GUARATINGUETÁ</span>
+          <div class="section-head__grid">
+            <h2 class="section-title">Padrão internacional.<br /><em>Acolhimento de perto.</em></h2>
+            <p class="section-desc">
+              Acreditamos que ir ao dentista pode — e deve — ser uma experiência leve, pontual e segura para toda a família, do Espaço Kids à reabilitação completa.
+            </p>
+          </div>
+        </div>
+
+        <div class="clinic-bento">
+          <figure class="bento-wide reveal">
+            <img src="assets/clinica-suite.webp" alt="Sala de atendimento moderna e equipada na Odonto Excellence" loading="lazy" />
+            <figcaption>
+              <strong>Estrutura completa no Centro</strong>
+              <span>Equipamentos atuais, protocolos rigorosos de biossegurança e atendimento pontual.</span>
+            </figcaption>
+          </figure>
+
+          <div class="bento-side">
+            <figure class="bento-card reveal delay-1">
+              <img src="assets/estetica-sorriso.webp" alt="Sorriso natural após tratamento estético" loading="lazy" />
+              <figcaption>
+                <span class="mono-tag">ESTÉTICA NATURAL</span>
+                <strong>Lentes de resina &amp; clareamento</strong>
+                <p>Planejamento estético pensado para harmonizar forma, cor e naturalidade sem exageros.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bento-card reveal delay-2">
+              <img src="assets/ortodontia-implante.webp" alt="Alinhador ortodôntico e modelo com implante dentário" loading="lazy" />
+              <figcaption>
+                <span class="mono-tag">PRECISÃO CLÍNICA</span>
+                <strong>Ortodontia, implantes &amp; Espaço Kids</strong>
+                <p>Soluções funcionais para todas as idades com condições facilitadas de pagamento.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Smart Evaluation Scheduler (Replaces broken 404 Form) -->
+    <section class="section" id="agendar">
+      <div class="container">
+        <div class="scheduler reveal">
+          <div class="scheduler__left">
+            <span class="mono-tag">03 // AGENDAMENTO SEM BUROCRACIA</span>
+            <h2 class="section-title">Agende sua<br /><em>avaliação gratuita.</em></h2>
+            <p class="section-desc">
+              Escolha o tratamento e o melhor turno para você. Montamos sua solicitação pronta para enviar direto no WhatsApp oficial da unidade — resposta rápida com a equipe da recepção.
+            </p>
+
+            <div class="scheduler__highlights">
+              <div class="hl-item">
+                <strong>Atendimento humano</strong>
+                <span>Agendamento direto com a recepção, sem burocracia</span>
+              </div>
+              <div class="hl-item">
+                <strong>Pagamento facilitado</strong>
+                <span>Avaliação transparente com opções acessíveis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scheduler__card">
+            <div class="form-row">
+              <label for="patientName">Seu nome (opcional)</label>
+              <input id="patientName" type="text" placeholder="Ex.: Mariana Silva" autocomplete="name" />
+            </div>
+
+            <div class="form-row">
+              <span class="form-label">Qual especialidade você procura?</span>
+              <div class="choice-pills" id="schedSpecGroup">
+                <button type="button" class="pill-btn is-selected" data-val="Clínico Geral">Clínico Geral</button>
+                <button type="button" class="pill-btn" data-val="Ortodontia">Ortodontia</button>
+                <button type="button" class="pill-btn" data-val="Implantes Dentários">Implantes</button>
+                <button type="button" class="pill-btn" data-val="Próteses Dentárias">Próteses</button>
+                <button type="button" class="pill-btn" data-val="Endodontia (Canal)">Canal</button>
+                <button type="button" class="pill-btn" data-val="Clareamento">Clareamento</button>
+                <button type="button" class="pill-btn" data-val="Estética e Lentes / Botox">Estética / Lentes</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <span class="form-label">Melhor período para atendimento</span>
+              <div class="choice-pills" id="schedTimeGroup">
+                <button type="button" class="pill-btn is-selected" data-val="Manhã (08h às 12h)">Manhã (08h–12h)</button>
+                <button type="button" class="pill-btn" data-val="Tarde (12h às 16h)">Tarde (12h–16h)</button>
+                <button type="button" class="pill-btn" data-val="Fim de tarde (16h às 19h)">Fim de tarde (16h–19h)</button>
+                <button type="button" class="pill-btn" data-val="Sábado (08h às 13h)">Sábado (08h–13h)</button>
+              </div>
+            </div>
+
+            <div class="message-preview" id="msgPreview"></div>
+
+            <div class="scheduler__actions">
+              <a id="schedWaBtn" href="https://api.whatsapp.com/send?phone=5512982561703" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+                <span>Enviar Solicitação no WhatsApp</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </a>
+              <a href="tel:+551230137750" class="btn btn--outline btn--full">Ligar na Recepção: (12) 3013-7750</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Real Google Reviews -->
+    <section class="section section--obsidian" id="depoimentos">
+      <div class="container">
+        <div class="section-head section-head--light reveal">
+          <span class="mono-tag">04 // QUEM JÁ CONFIA</span>
+          <div class="section-head__grid">
+            <h2 class="section-title">Nota 4,8 ★<br /><em>no Google Maps.</em></h2>
+            <p class="section-desc">
+              Experiências reais de pacientes atendidos na Odonto Excellence Guaratinguetá — com destaque para pontualidade, acolhimento e facilidade no pagamento.
+            </p>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-card__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              “Ótimo atendimento e excelentes profissionais! Fui muito bem atendida e resolveram meu problema com pontualidade. Ótimo custo benefício.”
+            </blockquote>
+            <footer>
+              <strong>Pri Zotelli</strong>
+              <span>Avaliação verificada · Google Maps</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal delay-1">
+            <div class="review-card__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>
+              “Ótima experiência! Forma de pagamento bem facilitada e excelentes profissionais… localização ótima…”
+            </blockquote>
+            <footer>
+              <strong>Well Barros</strong>
+              <span>Local Guide · Google Maps</span>
+            </footer>
+          </article>
+
+          <article class="review-card review-card--summary reveal delay-2">
+            <div class="review-summary__num">4,8<span>★</span></div>
+            <p class="review-summary__sub">Média de <strong>26 avaliações</strong> no Google Maps</p>
+            <p class="review-summary__quote">
+              “Profissionais qualificados e uma estrutura completa.”
+            </p>
+            <a href="https://www.google.com/maps/place/Odonto+Excellence+-+Guaratinguet%C3%A1/@-22.8126329,-45.1942636,17z" target="_blank" rel="noopener noreferrer" class="btn btn--white btn--sm">
+              <span>Ver todas no Google Maps</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Location & Hours -->
+    <section class="section" id="localizacao">
+      <div class="container">
+        <div class="location-grid">
+          <div class="hours-card reveal">
+            <div class="hours-card__top">
+              <span class="mono-tag">05 // HORÁRIO DE FUNCIONAMENTO</span>
+              <span class="status-pill" id="hoursStatusBadge">
+                <span class="status-pill__dot" aria-hidden="true"></span>
+                <span id="hoursStatusText">CONFERINDO</span>
+              </span>
+            </div>
+            <h2 class="section-title">Horários<br /><em>da unidade</em></h2>
+
+            <ul class="hours-list" id="hoursList">
+              <li data-day="1"><span>Segunda-feira</span><span>08:00 — 19:00</span></li>
+              <li data-day="2"><span>Terça-feira</span><span>08:00 — 19:00</span></li>
+              <li data-day="3"><span>Quarta-feira</span><span>08:00 — 19:00</span></li>
+              <li data-day="4"><span>Quinta-feira</span><span>08:00 — 19:00</span></li>
+              <li data-day="5"><span>Sexta-feira</span><span>08:00 — 19:00</span></li>
+              <li data-day="6"><span>Sábado</span><span>08:00 — 13:00</span></li>
+              <li data-day="0" class="is-closed"><span>Domingo</span><span>Fechado</span></li>
+            </ul>
+          </div>
+
+          <div class="address-card reveal delay-1">
+            <div class="address-card__map">
+              <iframe
+                title="Mapa da Odonto Excellence Guaratinguetá"
+                src="https://maps.google.com/maps?q=R.+Comendador+Rodrigues+Alves,+382+-+Centro,+Guaratingueta+-+SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+            <div class="address-card__body">
+              <span class="mono-tag">ONDE ESTAMOS · CENTRO</span>
+              <h3>R. Comendador Rodrigues Alves, 382</h3>
+              <p>Centro · Guaratinguetá - SP · CEP 12500-090 · Plus Code 5RP4+W7</p>
+
+              <div class="contact-grid">
+                <a href="https://api.whatsapp.com/send?phone=5512982561703" target="_blank" rel="noopener noreferrer" class="contact-box">
+                  <span>WHATSAPP OFICIAL</span>
+                  <strong>(12) 98256-1703</strong>
+                </a>
+                <a href="tel:+551230137750" class="contact-box">
+                  <span>TELEFONE FIXO</span>
+                  <strong>(12) 3013-7750</strong>
+                </a>
+                <a href="https://www.instagram.com/odontoexcellence_guaratingueta/" target="_blank" rel="noopener noreferrer" class="contact-box">
+                  <span>INSTAGRAM</span>
+                  <strong>@odontoexcellence_guaratingueta</strong>
+                </a>
+              </div>
+
+              <div class="address-card__actions">
+                <a href="https://www.google.com/maps/place/Odonto+Excellence+-+Guaratinguet%C3%A1/@-22.8126329,-45.1942636,17z" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                  <span>Traçar Rota no Google Maps</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+                </a>
+                <button type="button" class="btn btn--outline" id="copyAddrBtn">Copiar Endereço</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo-pill">
+            <img src="assets/logo-oe-official.webp" alt="Odonto Excellence" width="150" height="43" />
+          </div>
+          <div>
+            <strong>Odonto Excellence — Unidade Guaratinguetá</strong>
+            <span>Responsável Técnica: Dra. Jéssica de Araújo Pavan · CROSP-CL 021.668 · CRO-SP 13.1874</span>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <a href="#especialidades">Especialidades</a>
+          <a href="#clinica">A Clínica</a>
+          <a href="#agendar">Agendar</a>
+          <a href="#depoimentos">Depoimentos</a>
+          <a href="https://www.instagram.com/odontoexcellence_guaratingueta/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/OdontoExcellenceGuaratingueta/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://odontoexcellence.com.br/" target="_blank" rel="noopener noreferrer">Portal da Franquia</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>R. Comendador Rodrigues Alves, 382 · Centro, Guaratinguetá - SP · CEP 12500-090</span>
+        <button type="button" class="back-top" id="backTopBtn" aria-label="Voltar ao topo">TOPO ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
